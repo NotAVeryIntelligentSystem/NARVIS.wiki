@@ -4,6 +4,6 @@ NARVIS is a personal assistant connected to social network which can answer some
 
 It's build to be an agglomeration of modules which can be switched easily.
 
-It was made for scholar purposes by 4 students of the "Ecole des Mines d'Alès".
+Inspired by the "JARVIS" system from the "Iron Man" comics/movies, it was made for scholar purposes by 4 students of the "Ecole des Mines d'Alès - promotion INFRES 6".
 
 It's under MIT Licence.
